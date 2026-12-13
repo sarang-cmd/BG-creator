@@ -70,7 +70,7 @@ The Vite config uses a relative base, so it works for any repository name. The s
 
 ## Deploy BG-creator itself
 
-The included workflow builds and deploys BG-creator to GitHub Pages on pushes to `main` and on manual dispatch. In **Settings → Pages**, choose **GitHub Actions**.
+The included workflow builds BG-creator and publishes `dist/` to the `gh-pages` branch on pushes to `main` and on manual dispatch. In **Settings → Pages**, choose **Deploy from a branch**, then select `gh-pages` and `/ (root)`.
 
 ## License
 
