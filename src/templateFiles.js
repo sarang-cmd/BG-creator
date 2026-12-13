@@ -14,6 +14,7 @@ import selection from '../template/src/SelectionPanel.jsx?raw';
 import lightbox from '../template/src/Lightbox.jsx?raw';
 import credits from '../template/src/CreditsPage.jsx?raw';
 import wizard from '../template/src/PromptWizard.jsx?raw';
+import customScrollbar from '../template/src/CustomScrollbar.jsx?raw';
 import workflow from '../template/.github/workflows/deploy.yml?raw';
 import publishBat from '../template/publish.bat?raw';
 import publishPs1 from '../template/publish.ps1?raw';
@@ -38,6 +39,7 @@ export const templateFiles = {
   'src/Lightbox.jsx': lightbox,
   'src/CreditsPage.jsx': credits,
   'src/PromptWizard.jsx': wizard,
+  'src/CustomScrollbar.jsx': customScrollbar,
   '.github/workflows/deploy.yml': workflow,
   'publish.bat': publishBat,
   'publish.ps1': publishPs1,

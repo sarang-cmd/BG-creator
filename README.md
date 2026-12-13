@@ -12,7 +12,7 @@ Build a personal image-gallery repository from **your own images** - local files
 - Optionally refines a prompt with a **Groq** API key. The key is held only in memory for the current tab and is never included in the repository.
 - Downloads a complete repository ZIP containing a React/Vite gallery, images or external URL references, metadata, prompts, credits, conversion/download tools, and a hosting guide.
 - Includes separate `publish.bat`, `publish.ps1`, and `publish.sh` scripts that ask for a repository name and PAT, create the repository, commit and push `main`, and enable GitHub Pages.
-- Uses Lenis for smooth scrolling with reduced-motion support.
+- Uses Lenis for smooth scrolling with reduced-motion support and a custom draggable page scrollbar.
 
 ## Run BG-creator locally
 

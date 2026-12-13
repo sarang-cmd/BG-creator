@@ -49,7 +49,7 @@ Your site will be available at **__PAGES_URL__** after the Actions deployment fi
 - Search, category filters, and a dedicated Credits page.
 - Select images to copy links, download source ZIPs, or convert locally to PNG, JPEG, or WebP ZIPs.
 - A disclosure-first prompt quiz and prompt library.
-- Smooth scrolling with reduced-motion support.
+- Smooth scrolling with reduced-motion support and a custom draggable page scrollbar.
 
 ## Hosting and security notes
 
