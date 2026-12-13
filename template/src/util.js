@@ -28,7 +28,7 @@ export function creditLine(c) {
   const who = [c.author, c.org && c.org !== c.author ? c.org : null].filter(Boolean).join(', ');
   return [who, c.date].filter(Boolean).join(' · ');
 }
-export function imageAlt(image, version) { return `${image.title} — ${version === 'original' ? 'original, unmodified' : 'altered widescreen'} image`; }
+export function imageAlt(image, version) { return `${image.title} - ${version === 'original' ? 'original, unmodified' : 'altered widescreen'} image`; }
 export function useSmoothScroll() {
   useEffect(() => {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return undefined;

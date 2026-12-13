@@ -1,6 +1,6 @@
 # __SITE_TITLE__
 
-A personal image gallery generated with [BG-creator](https://github.com/sarang-cmd/BG-creator). This repository contains only the images and metadata supplied by its owner; it does not include images from the sarang.bg collection.
+A personal image gallery made with [BG-creator](https://github.com/sarang-cmd/BG-creator). This repository contains only the images and metadata supplied by its owner; it does not include images from the sarang.bg collection.
 
 ## Run locally
 
@@ -39,9 +39,9 @@ Your site will be available at **__PAGES_URL__** after the Actions deployment fi
 ## Add or change images
 
 - Local files are bundled in `public/originals/` and are included in the ZIP.
-- URL images are fetched when possible. If a host blocks browser access (CORS), the generated gallery keeps the external URL instead of bundling the file. Check that the host permits hotlinking and that you have permission to use the image.
+- URL images are fetched when possible. If a host blocks browser access (CORS), the gallery keeps the external URL instead of bundling the file. Check that the host permits hotlinking and that you have permission to use the image.
 - Edit `src/data/images.generated.json` to change titles, source credits, rights notes, and prompts. Keep IDs unique.
-- `CREDITS.md` and `PROMPTS.md` are generated from your entries and can be edited as your collection grows.
+- `CREDITS.md` and `PROMPTS.md` are created from your entries and can be edited as your collection grows.
 
 ## Gallery features
 
@@ -53,6 +53,6 @@ Your site will be available at **__PAGES_URL__** after the Actions deployment fi
 
 ## Hosting and security notes
 
-The site is static: GitHub Pages serves the production build and no backend is required. Image conversion happens in the browser. Groq is optional in BG-creator and is not required by this generated gallery; no API key is included here.
+The site is static: GitHub Pages serves the production build and no backend is required. Image conversion happens in the browser. Groq is optional in BG-creator and is not required by this gallery; no API key is included here.
 
 The original images retain their owners’ rights. Review every source and license before publishing. The website code is released under the [MIT license](LICENSE).

@@ -34,7 +34,7 @@ function replaceTokens(text, settings) {
 }
 
 function docsFor(entries, settings, prompt) {
-  const credits = ['# Credits', '', 'These notes were generated from the information supplied to BG-creator. Review and complete them before publishing. No ownership of third-party images is implied.', ''];
+  const credits = ['# Credits', '', 'These notes come from the information supplied to BG-creator. Review and complete them before publishing. No ownership of third-party images is implied.', ''];
   const prompts = ['# Prompts', '', 'The prompt below was created with BG-creator. Edit it to suit each image and your image editor.', '', '## Collection prompt', '', prompt || '_No prompt was added._', ''];
   entries.forEach((image) => {
     const c = image.credit;
@@ -102,7 +102,7 @@ export async function buildRepositoryZip({ items, settings: input, prompt, onPro
     entries.push({
       id, title, shortTitle: title, category: 'My collection', subject: title,
       originalFilename: originalName, alteredFilename: file,
-      credit, prompts: prompt ? [prompt] : [], promptNote: 'Generated with BG-creator. Edit this entry to add image-specific notes.',
+      credit, prompts: prompt ? [prompt] : [], promptNote: 'Added with BG-creator. Edit this entry to add image-specific notes.',
       identical: false, editLabel: 'Your image',
       original: null,
       altered: { file, path, raw, thumb: path },
@@ -131,6 +131,6 @@ export function downloadRepositoryZip(result) {
 export async function buildPublisherZip(settings) {
   const zip = new JSZip();
   ['publish.bat', 'publish.ps1', 'publish.sh'].forEach((file) => zip.file(file, templateFiles[file]));
-  zip.file('PUBLISHING.md', `# Publish your gallery\n\nPlace these scripts in the root of your generated repository, then run publish.bat on Windows or ./publish.sh on macOS/Linux.\n\nThe scripts ask for a GitHub owner, repository name, and PAT with repo and workflow permissions. They create a public repository, commit and push main, and enable GitHub Pages. The token is hidden and never saved.\n\nPlanned repository: ${settings.repoUrl}\nPlanned Pages URL: ${settings.pagesUrl}\n`);
+  zip.file('PUBLISHING.md', `# Publish your gallery\n\nPlace these scripts in the root of your repository, then run publish.bat on Windows or ./publish.sh on macOS/Linux.\n\nThe scripts ask for a GitHub owner, repository name, and PAT with repo and workflow permissions. They create a public repository, commit and push main, and enable GitHub Pages. The token is hidden and never saved.\n\nPlanned repository: ${settings.repoUrl}\nPlanned Pages URL: ${settings.pagesUrl}\n`);
   return zip.generateAsync({ type: 'blob', compression: 'DEFLATE' });
 }
